@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La_Piraterie, guilde Albion Online</title>
+<meta name="description" content="La_Piraterie : guilde francophone d’Albion Online. Découvre nos activités et rejoins l’équipage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F1F5F4;--fg:#10222B;--muted:#44585F;--card:#FFFFFF;--line:#C5D3D3;
+  --accent:#B3261E;--gold:#8A6A0A;--on-accent:#FFFFFF;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B1A22;--fg:#E8F1F2;--muted:#9DB2B8;--card:#12272F;--line:#23404B;
+    --accent:#E0524A;--gold:#D4AF37;--on-accent:#0B1A22;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B1A22;--fg:#E8F1F2;--muted:#9DB2B8;--card:#12272F;--line:#23404B;
+  --accent:#E0524A;--gold:#D4AF37;--on-accent:#0B1A22;color-scheme:dark;
+}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Barlow",system-ui,sans-serif;font-size:1.0625rem;line-height:1.6}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:1.25rem;align-items:center;height:56px;overflow-x:auto;white-space:nowrap}
+nav strong{font-family:"Pirata One",serif;font-weight:400;font-size:1.35rem;margin-right:auto}
+nav a{text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--fg)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.hero{padding:4.5rem 0 3.5rem}
+.hero h1{font-family:"Pirata One",serif;font-weight:400;font-size:clamp(3.6rem,15vw,8.5rem);line-height:.95;margin:0;letter-spacing:.01em}
+.hero h1 span{display:inline-block;position:relative}
+.hero h1 span::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.07em;background:var(--accent);border-radius:2px}
+.hero p{max-width:34rem;margin:1.75rem 0 2rem;font-size:1.25rem;color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:.85rem 1.5rem;border-radius:6px;font-weight:600;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.btn.alt{background:transparent;color:var(--fg);border:2px solid var(--fg);margin-left:.5rem}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-family:"Pirata One",serif;font-weight:400;font-size:2.4rem;margin:0 0 1.25rem}
+.lead{max-width:40rem;color:var(--muted)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin-top:1.75rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:1.25rem}
+.card h3{margin:0 0 .4rem;font-size:1.15rem}
+.card p{margin:0;color:var(--muted)}
+.scroll{overflow-x:auto;margin-top:1.5rem}
+table{border-collapse:collapse;width:100%;min-width:30rem;background:var(--card)}
+th,td{text-align:left;padding:.8rem 1rem;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--gold)}
+ul.rules{padding-left:1.2rem;max-width:40rem}
+ul.rules li{margin:.5rem 0}
+footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+html:root:root:root{--bg:#050505;--fg:#EDE6D6;--muted:#A89F8C;--card:#111010;--line:#2B2622;--accent:#C1272D;--gold:#D4AF37;--on-accent:#FFFFFF;color-scheme:dark}
+.card{border-top:3px solid var(--accent)}
+th{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <strong>La_Piraterie</strong>
+    <a href="#guilde">La guilde</a>
+    <a href="#territoire">Territoire</a>
+    <a href="#activites">Activités</a>
+    <a href="#recrutement">Recrutement</a>
+    <a href="#regles">Règles</a>
+    <a href="#avis">Avis</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>La<span>_</span>Piraterie</h1>
+    <p>Guilde francophone d’Albion Online. Deux repaires en Black Zone, une alliance et un territoire à défendre.</p>
+    <a class="btn" href="https://discord.gg/v2JWFzbjvn">Rejoindre le Discord</a>
+    <a class="btn alt" href="#recrutement">Voir le recrutement</a>
+  </div>
+</header>
+
+<main>
+<section id="guilde">
+  <div class="wrap">
+    <h2>La guilde</h2>
+    <p class="lead">La_Piraterie réunit des joueurs qui veulent progresser ensemble, sans pression inutile. Chacun trouve sa place : combat, craft, récolte ou économie.</p>
+    <div class="grid">
+      <div class="card"><h3>Combat</h3><p>Donjons, expéditions et sorties de groupe organisées par les officiers.</p></div>
+      <div class="card"><h3>Économie</h3><p>Craft, marché et caisse de guilde gérés de façon transparente.</p></div>
+      <div class="card"><h3>Entraide</h3><p>Les nouveaux sont accompagnés : builds, équipement, premiers pas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="territoire">
+  <div class="wrap">
+    <h2>Notre territoire</h2>
+    <p class="lead">La_Piraterie s’impose en Black Zone, avec le soutien de son alliance.</p>
+    <div class="grid">
+      <div class="card"><h3>2 repaires</h3><p>Deux repaires tenus en Black Zone.</p></div>
+      <div class="card"><h3>1 territoire</h3><p>Un territoire actuellement sous notre contrôle.</p></div>
+      <div class="card"><h3>Une alliance</h3><p>Nous combattons aux côtés de nos alliés.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="activites">
+  <div class="wrap">
+    <h2>Activités</h2>
+    <p class="lead">Le programme de la semaine. Les horaires précis sont annoncés sur le Discord.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Jour</th><th>Activité</th><th>Heure</th></tr></thead>
+        <tbody>
+          <tr><td>Mardi</td><td>Donjons de groupe</td><td>20h30</td></tr>
+          <tr><td>Jeudi</td><td>Craft et marché</td><td>20h30</td></tr>
+          <tr><td>Samedi</td><td>Sortie de guilde</td><td>21h00</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="recrutement">
+  <div class="wrap">
+    <h2>Rejoindre l’équipage</h2>
+    <p class="lead">Nous recrutons des joueurs motivés, débutants comme confirmés. Pour candidater, rejoins le Discord et présente-toi dans le salon de recrutement.</p>
+    <ul class="rules">
+      <li>Parler français</li>
+      <li>Avoir Discord et un micro pour les sorties de groupe</li>
+      <li>Jouer régulièrement et prévenir en cas d’absence</li>
+    </ul>
+    <p><a class="btn" href="https://discord.gg/v2JWFzbjvn">Postuler sur Discord</a></p>
+  </div>
+</section>
+
+<section id="regles">
+  <div class="wrap">
+    <h2>Règles de l’équipage</h2>
+    <ul class="rules">
+      <li>Respect entre membres, en jeu comme sur Discord</li>
+      <li>Le butin et la caisse de guilde suivent les règles annoncées par les officiers</li>
+      <li>Les consignes des officiers s’appliquent pendant les sorties</li>
+      <li>Les membres inactifs sans préavis peuvent être retirés</li>
+    </ul>
+  </div>
+</section>
+<section id="avis">
+  <div class="wrap">
+    <h2>Ton avis compte</h2>
+    <p class="lead">Tu fais partie de l’équipage ou tu l’as rejoint récemment ? Dis-nous ce que tu en penses, ça nous aide à améliorer la guilde.</p>
+    <iframe src="https://tally.so/embed/X50Odz?hideTitle=1&transparentBackground=1" style="width:100%;height:560px;border:0;margin-top:1.5rem" loading="lazy" title="Formulaire d’avis"></iframe>
+    <p><a href="https://tally.so/r/X50Odz">Ouvrir le formulaire dans une nouvelle page</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    La_Piraterie, guilde francophone sur Albion Online. Site de fans, non affilié à Sandbox Interactive.
+  </div>
+</footer>
+</body>
+</html>
